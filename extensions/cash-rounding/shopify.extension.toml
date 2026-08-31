@@ -1,0 +1,11 @@
+api_version = "2025-07"
+
+[[extensions]]
+name = "t:name"
+handle = "cash-rounding"
+uid = "52bfaeca-c00d-9945-8fc7-829feabf1a767305512e"
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/CashRoundingTile.tsx"
+target = "pos.home.tile.render"
